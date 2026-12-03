@@ -26,10 +26,4 @@
 <a href="https://linkedin.com/in/azra fathima" target="blank"></a>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=azraa01&show_icons=true&locale=en&layout=compact" alt="azraa01" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=azraa01&show_icons=true&locale=en" alt="azraa01" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=azraa01&" alt="azraa01" /></p>
-
-
+ 
